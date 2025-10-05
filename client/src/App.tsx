@@ -174,7 +174,7 @@ function VirtualWardrobeApp() {
             <div className="w-full max-w-4xl">
               <div className="mb-6 flex items-center gap-4">
                 <Button 
-                  variant="ghost" 
+                  variant="ghost"
                   onClick={() => handleBackToStep('hero')}
                   data-testid="button-back-to-hero"
                 >
@@ -197,7 +197,7 @@ function VirtualWardrobeApp() {
             <div className="max-w-4xl mx-auto">
               <div className="mb-6 flex items-center gap-4">
                 <Button 
-                  variant="ghost" 
+                  variant="ghost"
                   onClick={() => handleBackToStep('dimensions')}
                   data-testid="button-back-to-dimensions"
                 >
@@ -221,7 +221,7 @@ function VirtualWardrobeApp() {
               <div className="mb-6 flex items-center justify-between">
                 <div className="flex items-center gap-4">
                   <Button 
-                    variant="ghost" 
+                    variant="ghost"
                     onClick={() => handleBackToStep('occasion')}
                     data-testid="button-back-to-occasion"
                   >
@@ -238,14 +238,14 @@ function VirtualWardrobeApp() {
                 </div>
                 <div className="flex gap-2">
                   <Button 
-                    variant="outline" 
+                    variant="outline"
                     onClick={() => handleBackToStep('wardrobe')}
                     data-testid="button-view-wardrobe"
                   >
                     My Wardrobe
                   </Button>
                   <Button 
-                    variant="outline" 
+                    variant="outline"
                     onClick={() => handleBackToStep('grooming')}
                     data-testid="button-view-grooming"
                   >
@@ -284,7 +284,7 @@ function VirtualWardrobeApp() {
             <div className="max-w-6xl mx-auto">
               <div className="mb-6 flex items-center gap-4">
                 <Button 
-                  variant="ghost" 
+                  variant="ghost"
                   onClick={() => handleBackToStep('recommendations')}
                   data-testid="button-back-to-recommendations"
                 >
@@ -311,7 +311,7 @@ function VirtualWardrobeApp() {
             <div className="max-w-4xl mx-auto">
               <div className="mb-6 flex items-center gap-4">
                 <Button 
-                  variant="ghost" 
+                  variant="ghost"
                   onClick={() => handleBackToStep('recommendations')}
                   data-testid="button-back-from-grooming"
                 >
